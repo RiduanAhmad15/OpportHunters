@@ -1,0 +1,35 @@
+name = "opporthunters"
+main = "src/worker.js"
+compatibility_date = "2026-06-01"
+# Keep variables you add in the dashboard (MAIL_FROM, RESET_EMAIL) when GitHub builds redeploy.
+keep_vars = true
+
+# Static front end (public/) served by the Worker; /api/* is handled by src/worker.js
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# AI fallback (no key needed). Add the ANTHROPIC_API_KEY secret for Claude + live web search.
+[ai]
+binding = "AI"
+
+# Password changes, reset tokens, lockouts and weekly caches.
+# Created in your account as "opporthunters-kv".
+[[kv_namespaces]]
+binding = "OH_KV"
+id = "d9863dfdc0bb49a68fdae0a0a375be82"
+
+# Password-reset emails through Cloudflare Email Routing (enable Email Routing on your domain
+# and verify the owner's inbox as a destination address first).
+[[send_email]]
+name = "SEND_EMAIL"
+
+[vars]
+WORKERS_AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+CLAUDE_MODEL = "claude-sonnet-5-5"
+# MAIL_FROM   = "noreply@<your-domain>"   # set in the dashboard (Variables) or here
+# RESET_EMAIL = "<owner inbox>"           # set in the dashboard (Variables) or here
+
+# Secrets (dashboard: Settings > Variables and Secrets > type Secret; or `npx wrangler secret put NAME`):
+#   SESSION_SECRET     required: any long random string (signs login cookies)
+#   ANTHROPIC_API_KEY  recommended: live job search, weekly briefing, CV market check

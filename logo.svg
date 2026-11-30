@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="OpportHunters crosshair logo">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0" stop-color="#1f2a22"/>
+      <stop offset="1" stop-color="#070908"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa24a"/>
+      <stop offset="1" stop-color="#e5560c"/>
+    </linearGradient>
+  </defs>
+  <!-- dark badge -->
+  <circle cx="128" cy="128" r="122" fill="url(#bg)" stroke="#000" stroke-width="8"/>
+  <!-- forest silhouette -->
+  <path d="M18 168 L40 132 L50 150 L66 112 L82 146 L96 124 L112 156 L128 134 L146 160 L160 128 L176 150 L190 118 L206 148 L218 134 L240 168 A122 122 0 0 1 18 168 Z" fill="#0f1712" opacity=".9"/>
+  <!-- cartoon scope ring: thick black outline, blaze-orange body -->
+  <circle cx="128" cy="128" r="84" fill="none" stroke="#000" stroke-width="30"/>
+  <circle cx="128" cy="128" r="84" fill="none" stroke="url(#ring)" stroke-width="18"/>
+  <!-- glossy highlight -->
+  <path d="M70 84 A72 72 0 0 1 120 52" fill="none" stroke="#fff3e0" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <!-- crosshair arms -->
+  <g stroke="#000" stroke-width="16" stroke-linecap="round">
+    <line x1="128" y1="20" x2="128" y2="92"/>
+    <line x1="128" y1="164" x2="128" y2="236"/>
+    <line x1="20" y1="128" x2="92" y2="128"/>
+    <line x1="164" y1="128" x2="236" y2="128"/>
+  </g>
+  <g stroke="#f4efe6" stroke-width="7" stroke-linecap="round">
+    <line x1="128" y1="24" x2="128" y2="90"/>
+    <line x1="128" y1="166" x2="128" y2="232"/>
+    <line x1="24" y1="128" x2="90" y2="128"/>
+    <line x1="166" y1="128" x2="232" y2="128"/>
+  </g>
+  <!-- range ticks -->
+  <g stroke="#f4efe6" stroke-width="4" stroke-linecap="round">
+    <line x1="118" y1="108" x2="138" y2="108"/>
+    <line x1="118" y1="148" x2="138" y2="148"/>
+    <line x1="108" y1="118" x2="108" y2="138"/>
+    <line x1="148" y1="118" x2="148" y2="138"/>
+  </g>
+  <!-- bullseye -->
+  <circle cx="128" cy="128" r="11" fill="#ff6a13" stroke="#000" stroke-width="5"/>
+  <circle cx="125" cy="125" r="3" fill="#fff3e0"/>
+</svg>

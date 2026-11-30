@@ -1,0 +1,18 @@
+{
+  "name": "opporthunters",
+  "version": "2.2.0",
+  "private": true,
+  "description": "OpportHunters v2.2: job radar, tailored CVs and cover letters, weekly market briefing and CV health check. Developed by MohdRiduan. Cloudflare Workers app.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "local": "node --import ./scripts/register-cf.mjs scripts/local-server.mjs",
+    "test": "node --import ./scripts/register-cf.mjs scripts/test-worker.mjs",
+    "build:single": "node scripts/build-single.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "author": "MohdRiduan"
+}
